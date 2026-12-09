@@ -132,6 +132,12 @@ The following open-source frameworks, autonomous coding agents, and harness runt
 - **[Citadel](https://github.com/SethGammon/Citadel)** [![GitHub_Stars](https://img.shields.io/github/stars/SethGammon/Citadel?style=social&color=white)](https://github.com/SethGammon/Citadel/stargazers)  
   🏰 Agent orchestration harness for Claude Code and Codex with lifecycle hooks, skills, campaign persistence, and parallel worktrees.
 
+- **[ProPR](https://github.com/integry/propr)** [![GitHub_Stars](https://img.shields.io/github/stars/integry/propr?style=social&color=white)](https://github.com/integry/propr/stargazers)  
+  🧰 Runs coding agents in parallel in separate Docker containers and Git worktrees, turning labeled GitHub issues into reviewable pull requests.
+
+---
+
+
 ---
 
 ## ⚙️ Architectural Orchestration Patterns
